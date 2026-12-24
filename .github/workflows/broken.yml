@@ -1,0 +1,13 @@
+name: Broken YAML
+
+on: workflow_dispatch
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First step
+        run: echo "first" 
+     - name: Second step
+        run: echo "second"   
+          
